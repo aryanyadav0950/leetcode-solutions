@@ -50,6 +50,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aryanyadav0950/leetcode-solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/aryanyadav0950/leetcode-solutions/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/aryanyadav0950/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/aryanyadav0950/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aryanyadav0950/leetcode-solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/aryanyadav0950/leetcode-solutions/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1406-stone-game-iii](https://github.com/aryanyadav0950/leetcode-solutions/tree/master/1406-stone-game-iii) |
@@ -125,6 +126,7 @@
 | [0268-missing-number](https://github.com/aryanyadav0950/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [1122-relative-sort-array](https://github.com/aryanyadav0950/leetcode-solutions/tree/main/1122-relative-sort-array/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/aryanyadav0950/leetcode-solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
+| [1357-apply-discount-every-n-orders](https://github.com/aryanyadav0950/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/aryanyadav0950/leetcode-solutions/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/aryanyadav0950/leetcode-solutions/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/aryanyadav0950/leetcode-solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
@@ -705,6 +707,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/aryanyadav0950/leetcode-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/aryanyadav0950/leetcode-solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
